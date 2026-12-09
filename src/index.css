@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-royal: #1455D9;
+  --color-royal-deep: #0E3FA6;
+  --color-sky-brand: #65B6FF;
+  --color-ink: #0B1B3B;
+  --color-ink-muted: #4B5E80;
+  --color-surface-ice: #F4F8FF;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #0b1b3b;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom subtle perspective and 3D utility helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Clean custom scrollbar only for internal mobile overflow if viewport height is tiny */
+.section-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.section-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.section-scroll::-webkit-scrollbar-thumb {
+  background: rgba(20, 85, 217, 0.2);
+  border-radius: 9999px;
+}
